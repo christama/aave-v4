@@ -1,4 +1,4 @@
-from z3 import *
+from z3 import * 
 
 RAY = IntVal(10**27)
 rayMulUp = lambda a, b: (a * b + RAY - 1) / RAY
